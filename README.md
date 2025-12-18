@@ -234,8 +234,3 @@ Result:
 - Observed:
 - Low false positives and false negatives
 - Important features aligned with stellar and planetary physics
-
----
-
-## Step 18: Model Saving
-- Saved trained Random Forest model:
